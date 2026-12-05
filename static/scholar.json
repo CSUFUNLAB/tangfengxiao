@@ -1,9 +1,15 @@
 {
-  "last_updated": "2026-11-02 00:10:45",
+  "last_updated": "2026-12-05 12:42:08",
   "citations": 9515,
   "h_index": 41,
   "i10_index": 66,
   "papers": [
+    {
+      "title": "TIC-Former: Load-Robust Cross-Layer Learning for Wireless Interference Identification under Traffic-Domain Shift",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:ML0RJ9NH7IQC",
+      "citation": 0,
+      "year": "2026"
+    },
     {
       "title": "From Numerical Metrics to Semantic Evaluation: A Survey on Network Performance Evaluation with Large Language Models",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:Z5m8FVwuT1cC",
@@ -29,7 +35,7 @@
       "year": "2026"
     },
     {
-      "title": "Adaptive Dominant Spectral Summary Guided Macro-Context Retrieval for Robust Multivariate Time Series Forecasting",
+      "title": "Adaptive dominant spectral summary guided macro-context retrieval for robust multivariate time series forecasting",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:z_wVstp3MssC",
       "citation": 0,
       "year": "2026"
@@ -56,12 +62,6 @@
       "title": "A large language model-based framework for multi-step evidence retrieval and reasoning in cyber threat intelligence credibility verification",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:zLWjf1WUPmwC",
       "citation": 0,
-      "year": "2026"
-    },
-    {
-      "title": "Adapting network information into semantics for generalizable and plug-and-play multi-scenario network diagnosis",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:XiVPGOgt02cC",
-      "citation": 9,
       "year": "2026"
     }
   ]
