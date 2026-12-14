@@ -1,9 +1,21 @@
 {
-  "last_updated": "2026-12-07 00:10:16",
+  "last_updated": "2026-12-14 00:12:31",
   "citations": 9515,
   "h_index": 41,
   "i10_index": 66,
   "papers": [
+    {
+      "title": "A von Neumann Entropy-Driven Quantum Tabu Search for Edge Server Placement in 5G Networks",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:BwyfMAYsbu0C",
+      "citation": 0,
+      "year": "2026"
+    },
+    {
+      "title": "Toward Lightweight Consistency-Aware Synchronization in Digital Twin Edge Networks with eBPF",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:4MWp96NkSFoC",
+      "citation": 0,
+      "year": "2026"
+    },
     {
       "title": "TIC-Former: Load-Robust Cross-Layer Learning for Wireless Interference Identification under Traffic-Domain Shift",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:ML0RJ9NH7IQC",
@@ -49,18 +61,6 @@
     {
       "title": "PIWich: Enhancing Quadrotor UAV Fault Diagnosis Under Imbalanced Data via Physics-Informed End-to-End Learning",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:vDijr-p_gm4C",
-      "citation": 0,
-      "year": "2026"
-    },
-    {
-      "title": "Information-Entropy-Driven Fault Propagation Modeling for Probabilistic Network Performance Prediction",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:epqYDVWIO7EC",
-      "citation": 0,
-      "year": "2026"
-    },
-    {
-      "title": "A large language model-based framework for multi-step evidence retrieval and reasoning in cyber threat intelligence credibility verification",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:zLWjf1WUPmwC",
       "citation": 0,
       "year": "2026"
     }
