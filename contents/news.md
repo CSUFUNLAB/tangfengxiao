@@ -1,6 +1,6 @@
 ## Recent News
 - 📢 2026.09.01, **TCOM**+1, Adapting network information into semantics for generalizable and plug-and-play multi-scenario network diagnosis is accepted by IEEE Transactions on Communications, Congratulations to Tiao Tan🎉.
-- 📢 2025.08.28, **TON**+1, TB-Health: Task-Oriented Behavior Tree-Based Performance and Health Evaluation in Dynamic Networks is accepted by  IEEE Transactions on Networking, Congratulations to Xun Yuan🎉.
+- 📢 2026.08.28, **TON**+1, TB-Health: Task-Oriented Behavior Tree-Based Performance and Health Evaluation in Dynamic Networks is accepted by  IEEE Transactions on Networking, Congratulations to Xun Yuan🎉.
 - 📢 2026.07.17, **TCOM**+1, Collaborative Trajectory and Resource Optimization in Multi-UAV MEC under Jamming: An LLM-guided MARL Framework is accepted by IEEE Transactions on Communications, Congratulations to Yeguang Qin🎉.
 - 📢 2026.05.12, **TMC**+1, Kgv: Integrating large language models with knowledge graphs for cyber threat intelligence credibility assessment is accepted by IEEE Transactions on Mobile Computing, Congratulations to Zongye Wu🎉.
 - 📢 2026.04.27, **EUROSYS**+1, PointShuffler: Accelerating Point Cloud Neural Networks on General-Purpose GPUs is accepted by Proceedings of the 21st European Conference on Computer Systems, Congratulations to Zhengjie Jin🎉.
