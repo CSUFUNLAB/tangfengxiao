@@ -1,9 +1,15 @@
 {
-  "last_updated": "2026-12-14 00:12:31",
+  "last_updated": "2026-12-21 00:09:11",
   "citations": 9515,
   "h_index": 41,
   "i10_index": 66,
   "papers": [
+    {
+      "title": "Health Management for Networked Collaborative Agents: Bridging Body, Cognition, and Behavior",
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:p__nRnzSRKYC",
+      "citation": 0,
+      "year": "2026"
+    },
     {
       "title": "A von Neumann Entropy-Driven Quantum Tabu Search for Edge Server Placement in 5G Networks",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:BwyfMAYsbu0C",
@@ -55,12 +61,6 @@
     {
       "title": "PALM: Protocol-Aware PCIe Link Fault Prediction for Large-Scale GPU Clusters",
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:uWiczbcajpAC",
-      "citation": 0,
-      "year": "2026"
-    },
-    {
-      "title": "PIWich: Enhancing Quadrotor UAV Fault Diagnosis Under Imbalanced Data via Physics-Informed End-to-End Learning",
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=_QJD5MgAAAAJ&sortby=pubdate&citation_for_view=_QJD5MgAAAAJ:vDijr-p_gm4C",
       "citation": 0,
       "year": "2026"
     }
